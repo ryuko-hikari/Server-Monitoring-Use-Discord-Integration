@@ -1,4 +1,3 @@
-# --- KONFIGURASI ---
 $webhookURL = "#"
 $serverName = $env:COMPUTERNAME
 $waktuSekarang = Get-Date
