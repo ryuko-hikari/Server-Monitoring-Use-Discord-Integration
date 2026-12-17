@@ -201,8 +201,7 @@ while ($listener.IsListening) {
             $res.OutputStream.Close()
             continue
         }
-
-        # --- ROUTING ENDPOINT BULK DOWNLOAD AS ZIP ---
+        
         if ($req.Url.AbsolutePath -eq "/bulk-download" -and $req.HttpMethod -eq "POST") {
             $reader = New-Object System.IO.StreamReader($req.InputStream)
             $rawBody = $reader.ReadToEnd()
